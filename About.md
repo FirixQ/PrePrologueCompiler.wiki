@@ -1,5 +1,3 @@
-# Welcome to the PrePrologueCompiler wiki!
-
 ## What is PrePrologue?
 PreProLogue is a pre-processor for Prologue. 
 
